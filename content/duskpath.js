@@ -9,7 +9,7 @@
    ========================================================================== */
 "use strict";
 
-const UPDATED = "23 November 2026";
+const UPDATED = "30 November 2026";
 const OPERATOR = "Suphi Atılım Çeliköz - SafeCargo Yazılım Teknoloji ve Danışmanlık Hizmetleri (Türkiye)";
 
 const contact = function (intro) {
@@ -118,7 +118,7 @@ module.exports = {
         "<li>Your tracks stay on your phone. With an account they are backed up to a private store that only you can read.</li>",
         "<li>Activities are private by default.</li>",
         "<li>When something is shared (a share card or a map preview), the start and finish are cut, and every stretch inside a privacy zone is cut together with an extra random distance, so the cut does not reveal where the zone ends. Shared images carry no times of day.</li>",
-        "<li>Map tiles are requested from a map provider while you look at a map, which tells that provider the area you view. No tile requests are made while the app is in the background. The provider is not chosen yet and will be named here before release.</li>",
+        "<li>Map tiles are requested from a map provider while you look at a map, which tells that provider your IP address and the area you view. During testing the tiles come from OpenFreeMap (openfreemap.org), a free public map service; before the public release we will move to a provider with a data processing agreement and name it here. No tile requests are made while the app is in the background.</li>",
         "</ul>",
         "</section>",
 
@@ -153,7 +153,7 @@ module.exports = {
         "<li>Our subscription provider (RevenueCat) and the app stores (Apple, Google), for purchases.</li>",
         "<li>A crash reporting service with EU data residency.</li>",
         "<li>An email provider, to send your sign-in code.</li>",
-        "<li>A map tile provider.</li>",
+        "<li>OpenFreeMap (openfreemap.org), for map tiles during testing.</li>",
         "</ul>",
         "<p>Some of these providers are not chosen yet. We will list the providers, and the legal basis for any transfer outside your country (for example to the United States), here once they are confirmed.</p>",
         "</section>",
