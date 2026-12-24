@@ -199,8 +199,8 @@ function build(options) {
     });
   });
 
-  /* Uygulama bölümleri (Duskpath, ScratchMiles): yalnızca İngilizce, hreflang çifti yok */
-  ["duskpath", "scratchmiles"].forEach(function (app) {
+  /* Uygulama bölümleri (Duskpath, ScratchMiles, Gardivo): yalnızca İngilizce, hreflang çifti yok */
+  ["duskpath", "scratchmiles", "gardivo"].forEach(function (app) {
     req("src/templates/app-section.js").all(req("content/" + app + ".js")).forEach(function (p) { out.push(p); });
   });
 

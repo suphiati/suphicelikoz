@@ -1,5 +1,5 @@
 /* =============================================================================
-   Uygulama bölümleri (yalnızca İngilizce, Türkçe eşi yok): Duskpath, ScratchMiles.
+   Uygulama bölümleri (yalnızca İngilizce, Türkçe eşi yok): Duskpath, ScratchMiles, Gardivo.
    İçerik: content/<uygulama>.js (order, navLabel, pages). Ana menüde değil;
    sayfalar alt menüyle birbirine bağlı. Mağazalar bu adresleri ister.
    ========================================================================== */
